@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Natsu Xiter ofc</title>
+  <!-- Fontes Orbitron & Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome para ícones do footer -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- CSS Principal -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Banner de Promoção -->
+  <div class="promo-banner">
+    <div class="promo-content">
+      <span class="promo-text">🚀 LOJA EM PROMOÇÃO! 🚀</span>
+      <span class="promo-code">
+        Use o cupom <strong>Natsu40</strong> com <strong>40% de desconto</strong> ⚡
+      </span>
+      <div class="countdown-timer">
+        <span class="timer-text">⏱️ Oferta esgota em: ⏱️</span>
+        <span class="timer-display"><span id="minutes">10</span>:<span id="seconds">00</span></span>
+      </div>
+    </div>
+  </div>
+  
+  <div class="container">
+    <img src="https://i.ibb.co/4RC4tmkm/unnamed.gif" alt="Avatar" class="profile-pic" />
+    <h1>Natsu xiter ofc</h1>
+    <h3>Essa vai ser sua mira!!!</h3>
+    <h4>O melhor Xit do Cenário!!</h4>
+    <div class="video-container">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/iFsQFjeBy7E?si=7aEG7Ov504aJDkT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <!-- Card de Status Online -->
+    <div class="status-card">
+      <div class="status-indicator">
+        <div class="online-dot"></div>
+        <span>Estamos Online</span>
+      </div>
+      <h3>🚀 Entrega Automática</h3>
+      <p>Seus produtos são entregues instantaneamente após a compra!</p>
+    </div>
+    <hr />
+    <div class="links">
+      <a href="https://discord.gg/ByeHf2NpUM" class="link-btn with-img">
+        <span class="with-img">
+          <img src="https://i.ibb.co/4RC4tmkm/unnamed.gif" alt="Discord" />
+          Suporte / Discord 
+        </span>
+      </a>
+      <a href="https://natsuxiterr.centralcart.com.br/" class="link-btn with-img">
+        <span class="with-img">
+          <img src="https://i.pinimg.com/736x/17/1a/99/171a99b669441add853de82e405c2ae2.jpg" alt="Loja Online" />
+          Loja online
+        </span>
+      </a>
+    </div>
+  </div>
+  
+  <!-- NOVO FOOTER CLIENTE-FOCADO -->
+  <footer class="custom-footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img src="https://i.ibb.co/4RC4tmkm/unnamed.gif" alt="Logo Natsu" />
+        <span>Natsu xiter ofc</span>
+        <p>Produtos exclusivos, entrega automática e suporte imediato!</p>
+      </div>
+      <div class="footer-buy">
+        <h4>Vantagens Para Você</h4>
+        <ul>
+          <li>🔒 Pagamento seguro via Pix, cartão ou boleto</li>
+          <li>⚡ Receba automaticamente após a compra</li>
+          <li>🚀 Suporte ágil e dedicado</li>
+          <li>⭐ Clientes 100% satisfeitos</li>
+        </ul>
+        <a href="https://natsuxiterr.centralcart.com.br/" class="footer-btn">Comprar Agora</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Suporte & Contato</h4>
+        <a href="https://discord.gg/DKdFChTzn" class="footer-btn">Discord 24h</a>
+        <a href="mailto:contato@natsuxiter.com.br" class="footer-btn">Email</a>
+      </div>
+      <div class="footer-social">
+        <h4>Siga nas Redes</h4>
+        <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="social-icon"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 Natsu xiter ofc. Todos os direitos reservados.</span>
+      <span>Feito com ❤ para clientes especiais!</span>
+      <a href="#" class="back-top">↑ Voltar ao topo</a>
+    </div>
+  </footer>
+
+  <script>
+    // Cronômetro de 10 minutos
+    let timeLeft = 10 * 60;
+    function updateTimer() {
+      const minutes = Math.floor(timeLeft / 60);
+      const seconds = timeLeft % 60;
+      document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+      document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+      if (timeLeft > 0) {
+        timeLeft--;
+      } else {
+        timeLeft = 10 * 60;
+      }
+    }
+    setInterval(updateTimer, 1000);
+    updateTimer();
+  </script>
+</body>
+</html>
